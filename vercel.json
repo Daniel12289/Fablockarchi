@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/_api/:path*",
+      "destination": "https://fablockarchi.floot.app/_api/:path*"
+    }
+  ]
+}
